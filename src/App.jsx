@@ -36,7 +36,7 @@ function App() {
       <header>
         <h1>DevOps Task Board</h1>
         <p className="subtitle">
-          React + Docker + Jenkins CI/CD React + Docker + Jenkins CI/CD &middot; buildmiddot; auto-deployed by Jenkins React + Docker + Jenkins CI/CD &middot; buildmiddot; build <span data-testid="version">{APP_VERSION}</span>
+          React + Docker + Jenkins CI/CD &middot; auto-deployed by Jenkins &middot; build <span data-testid="version">{APP_VERSION}</span>
         </p>
       </header>
 
