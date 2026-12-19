@@ -7,8 +7,8 @@ and an automated Jenkins pipeline.
 |---|---|
 | `npm run dev` | local dev server |
 | `npm run test:ci` | Vitest unit + component tests, JUnit report (`reports/junit.xml`), coverage gate |
-| `docker build -t <user>/devops-react-app:1.0.0 .` | multi-stage production image (nginx) |
-| `docker run -d -p 3000:80 <user>/devops-react-app:1.0.0` | run it on http://localhost:3000 |
+| `docker build -t d4rkkkk/devops-react-app:1.0.0 .` | multi-stage production image (nginx) |
+| `docker run -d -p 3000:80 d4rkkkk/devops-react-app:1.0.0` | run it on http://localhost:3000 |
 
 ## Pipeline (`Jenkinsfile`)
 Checkout → Install & Test (node:22-alpine container, JUnit + coverage published, build fails on

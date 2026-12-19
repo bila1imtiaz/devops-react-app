@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKERHUB_REPO = 'DOCKERHUB_USERNAME/devops-react-app'   // <-- your Docker Hub repo
+        DOCKERHUB_REPO = 'd4rkkkk/devops-react-app'
         IMAGE_TAG      = "${env.BUILD_NUMBER}"
         CONTAINER_NAME = 'devops-react-app'
         APP_PORT       = '3000'                                   // host port of the live app
